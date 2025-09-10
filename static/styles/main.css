@@ -1,0 +1,88 @@
+body {
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 2em;
+}
+.login-form {
+    background: #fff;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    max-width: 300px;
+}
+.login-form h2 {
+    margin: 0 0 1em 0;
+    text-align: center;
+}
+.login-form input, .login-form button {
+    padding: 0.7em;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.login-form button {
+    background: #a18cd1;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+header {
+    background: linear-gradient(90deg, #a18cd1 0%, #fbc2eb 100%);
+    color: #222;
+    padding: 2em;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.estetica {
+    margin: 2em auto;
+    padding: 2em;
+    border-radius: 20px;
+    max-width: 700px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+.vaporwave {
+    background: linear-gradient(135deg, #ffb6c1 0%, #b2f7ef 100%);
+    color: #6c3483;
+    font-family: 'Press Start 2P', cursive;
+}
+.y2k {
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+    color: #0f2027;
+    font-family: 'Orbitron', sans-serif;
+}
+.cyberpunk {
+    background: linear-gradient(135deg, #232526 0%, #ff512f 100%);
+    color: #39ff14;
+    font-family: 'Share Tech Mono', monospace;
+}
+.dreamcore {
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    color: #5c5470;
+    font-family: 'Indie Flower', cursive;
+}
+.frutiger-aero {
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    color: #2d3436;
+    font-family: Arial, sans-serif;
+}
+.frutiger-metro {
+    background: linear-gradient(135deg, #dff9fb 0%, #f6e58d 100%);
+    color: #30336b;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.estetica img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
